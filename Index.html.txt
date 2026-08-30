@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Leadership Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2b6cb0;
+            --text-main: #2d3748;
+            --text-light: #718096;
+            --bg-light: #f7fafc;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+        }
+
+        header h2 {
+            font-size: 1.25rem;
+            font-weight: 400;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            font-size: 1.75rem;
+        }
+
+        /* Bio Section */
+        .bio-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+            align-items: start;
+            margin-bottom: 3rem;
+        }
+
+        .headshot-placeholder {
+            width: 100%;
+            aspect-ratio: 1/1;
+            background-color: #cbd5e0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+            font-style: italic;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .bio-text p {
+            margin-bottom: 1rem;
+        }
+
+        /* Topics Section */
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .topic-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.2s ease;
+        }
+
+        .topic-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .topic-card h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.75rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-light);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        footer a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .bio-grid {
+                grid-template-columns: 1fr;
+            }
+            .headshot-placeholder {
+                max-width: 250px;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>[Your Name Here]</h1>
+        <h2>Associate Provost & Full Professor | Champion for Student Success & Academic Innovation</h2>
+    </header>
+
+    <div class="container">
+        
+        <section class="bio-grid">
+            <div>
+                <div class="headshot-placeholder">
+                    [Insert Professional Headshot]
+                </div>
+            </div>
+            <div class="bio-text">
+                <h2 class="section-title">Executive Biography</h2>
+                <p>As an Associate Provost and Full Professor, I bridge academic vision with operational excellence. My leadership philosophy is grounded in data-informed strategic planning, cultivating student success, and fostering innovative, future-proof curricula.</p>
+                <p>Holding a PhD from Cornell University and an MBA, I bring a unique multidisciplinary perspective to institutional leadership. My background merges deep expertise in language and cultural studies with the rigorous analytical and systems-thinking skills developed during my service as a nuclear engineer during Operation Iraqi Freedom.</p>
+                <p>I am dedicated to building collaborative institutional cultures, advancing faculty development, and aligning academic affairs with long-term strategic institutional goals.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Key Presentations & Initiatives</h2>
+            <div class="topics-grid">
+                
+                <div class="topic-card">
+                    <h3>The AI-Ready Graduate</h3>
+                    <p>Presented at the Center for Teaching and Learning retreat. Focused on engineering custom interactive tools and integrating frontier AI models into higher education curricula to prepare students for an evolving workforce.</p>
+                </div>
+
+                <div class="topic-card">
+                    <h3>Community-Engaged Academic Consulting</h3>
+                    <p>Designed and structured senior capstone initiatives bridging academic theory with local economic impact. Oversaw student teams developing QR code heritage and commerce initiatives in partnership with downtown business councils.</p>
+                </div>
+
+                <div class="topic-card">
+                    <h3>Data-Informed Strategic Planning</h3>
+                    <p>Leading initiatives that align institutional data, academic program review, and resource allocation to support sustainable enrollment growth and equitable student success metrics.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Connect with me on <a href="[Your LinkedIn URL]">LinkedIn</a> or reach out via <a href="mailto:your.email@example.com">Email</a>.</p>
+    </footer>
+
+</body>
+</html>
